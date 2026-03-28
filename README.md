@@ -1,0 +1,1 @@
+# Empório da Afiação v3\n\nVersão refinada, com mais detalhes visuais e melhor proporção tipográfica.\n
